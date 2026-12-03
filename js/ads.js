@@ -1,6 +1,6 @@
 /* ==========================================================================
    Ads + anonymous visit count, driven by the shared site config:
-   https://ryanbrosius.com/games/site-config.js (repo Ryan-Brosius/games).
+   https://ryanbrosius.com/webgames/site-config.js (repo Ryan-Brosius/webgames).
    - Ads stay OFF until adsenseClient and adSlots.belowGame are filled in there.
    - Light by design: at most one slot below the board. No popups, no video.
    - Visit count: one anonymous +1 per browser per day. No personal data.

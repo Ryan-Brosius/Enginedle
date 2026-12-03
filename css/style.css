@@ -165,3 +165,6 @@ b { color: #fff; }
     .tb-btn { padding: 5px 8px; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* Mobile: no grey flash on tap */
+* { -webkit-tap-highlight-color: transparent; }
