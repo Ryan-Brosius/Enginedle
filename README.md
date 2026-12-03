@@ -20,6 +20,6 @@ Ads are **off**. They're set in one place for all of Ryan's games: `site-config.
 2. While you wait for approval, AdSense asks you to add its verification snippet or an `ads.txt` file. **`ads.txt` must sit at the domain root**, so it goes in the `Ryan-Brosius.github.io` repo, not here.
 3. Once approved, create one display ad unit (horizontal, responsive) in AdSense → Ads → By ad unit.
 4. Put your publisher ID (`ca-pub-...`) in `adsenseClient` and the ad unit ID in `adSlots.belowGame` in `site-config.js` in the webgames repo, then commit and push that repo. Every game picks it up.
-5. For EEA/UK visitors, turn on Google's consent message (AdSense → Privacy & messaging → European regulations). The privacy page (`privacy.html`) already covers ads.
+5. For EEA/UK visitors, turn on Google's consent message (AdSense → Privacy & messaging → European regulations). AdSense needs a privacy policy page before approval: re-add a simple one when signing up.
 
 Keep it light: one slot below the board. Don't put ads over the board or in popups.
